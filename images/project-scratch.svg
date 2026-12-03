@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-label="Скриншот игры на Scratch">
+    <defs>
+        <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#33323b"/>
+            <stop offset="1" stop-color="#5c5a60"/>
+        </linearGradient>
+        <linearGradient id="flame" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#e8a03c"/>
+            <stop offset="1" stop-color="#b5563a"/>
+        </linearGradient>
+    </defs>
+
+    <rect width="1200" height="800" fill="url(#sky)"/>
+
+    <!-- звёзды -->
+    <g fill="#f5f1ea">
+        <circle cx="120" cy="110" r="4" opacity=".9"/>
+        <circle cx="260" cy="210" r="3" opacity=".6"/>
+        <circle cx="420" cy="90" r="5" opacity=".8"/>
+        <circle cx="560" cy="180" r="3" opacity=".5"/>
+        <circle cx="760" cy="120" r="4" opacity=".8"/>
+        <circle cx="940" cy="230" r="3" opacity=".6"/>
+        <circle cx="1080" cy="110" r="5" opacity=".9"/>
+        <circle cx="160" cy="330" r="3" opacity=".5"/>
+        <circle cx="700" cy="330" r="4" opacity=".6"/>
+        <circle cx="1020" cy="400" r="3" opacity=".5"/>
+        <circle cx="330" cy="430" r="3" opacity=".4"/>
+        <circle cx="880" cy="80" r="3" opacity=".7"/>
+    </g>
+
+    <!-- планета -->
+    <g>
+        <circle cx="990" cy="300" r="92" fill="#8d7f74"/>
+        <ellipse cx="990" cy="300" rx="150" ry="34" fill="none" stroke="#cfc7ba" stroke-width="10" opacity=".75" transform="rotate(-18 990 300)"/>
+        <circle cx="960" cy="272" r="16" fill="#6b665d" opacity=".6"/>
+        <circle cx="1016" cy="322" r="11" fill="#6b665d" opacity=".5"/>
+    </g>
+
+    <!-- астероиды -->
+    <g fill="#7d7870" stroke="#4d4a45" stroke-width="3">
+        <path d="M210 520l38-22 34 16 10 34-28 26-38-6-16-26z"/>
+        <path d="M1080 560l26-16 24 12 6 24-20 18-26-4-12-18z"/>
+        <path d="M820 610l20-12 18 9 4 18-14 14-20-3-8-14z"/>
+    </g>
+
+    <!-- ракета -->
+    <g transform="translate(600 380) rotate(-12)">
+        <path d="M-24 150c-22 46-20 74-8 92 20-10 34-30 44-58z" fill="url(#flame)"/>
+        <path d="M-70 30c-26 34-34 74-26 118l52-34z" fill="#b5563a"/>
+        <path d="M70 30c26 34 34 74 26 118l-52-34z" fill="#b5563a"/>
+        <path d="M0-190c46 42 72 112 72 190 0 52-14 96-38 132h-68C-58 96-72 52-72 0c0-78 26-148 72-190z" fill="#f5f1ea" stroke="#cfc7ba" stroke-width="3"/>
+        <circle cx="0" cy="-40" r="34" fill="#33323b" stroke="#b5563a" stroke-width="8"/>
+        <circle cx="-12" cy="-52" r="9" fill="#f5f1ea" opacity=".85"/>
+        <rect x="-26" y="80" width="52" height="18" rx="6" fill="#b5563a"/>
+        <rect x="-26" y="112" width="52" height="18" rx="6" fill="#8d7f74"/>
+    </g>
+
+    <!-- земля -->
+    <path d="M0 690c180-56 330 34 520 0s400-52 680 6v104H0z" fill="#2b2925"/>
+    <path d="M0 726c180-40 340 26 540 0s390-40 660 8" fill="none" stroke="#4d4a45" stroke-width="6"/>
+
+    <!-- HUD: очки -->
+    <g>
+        <rect x="56" y="48" width="190" height="72" rx="14" fill="#f5f1ea" opacity=".96"/>
+        <path d="M96 66l8 17 19 3-14 13 4 19-17-9-17 9 4-19-14-13 19-3z" fill="#b5563a"/>
+        <text x="150" y="98" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700" fill="#2b2925">120</text>
+    </g>
+
+    <!-- HUD: уровень -->
+    <g>
+        <rect x="944" y="48" width="200" height="72" rx="14" fill="#f5f1ea" opacity=".96"/>
+        <text x="976" y="96" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" fill="#6b665d">УРОВЕНЬ</text>
+        <text x="1104" y="97" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700" fill="#b5563a">3</text>
+    </g>
+</svg>

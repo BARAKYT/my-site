@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-label="Скриншот страницы на HTML и CSS">
+    <rect width="1200" height="800" fill="#ece7df"/>
+
+    <!-- окно браузера -->
+    <rect x="90" y="70" width="1020" height="660" rx="12" fill="#f5f1ea" stroke="#cfc7ba" stroke-width="2"/>
+    <rect x="90" y="70" width="1020" height="52" rx="12" fill="#e3ddd2"/>
+    <rect x="90" y="108" width="1020" height="14" fill="#e3ddd2"/>
+    <circle cx="124" cy="96" r="7" fill="#b5563a"/>
+    <circle cx="148" cy="96" r="7" fill="#cfc7ba"/>
+    <circle cx="172" cy="96" r="7" fill="#cfc7ba"/>
+    <rect x="230" y="82" width="500" height="28" rx="14" fill="#f5f1ea"/>
+    <rect x="250" y="94" width="180" height="5" rx="2.5" fill="#cfc7ba"/>
+
+    <!-- контент страницы -->
+    <rect x="140" y="170" width="66" height="7" rx="3.5" fill="#b5563a"/>
+    <rect x="140" y="196" width="66" height="7" rx="3.5" fill="#cfc7ba"/>
+
+    <rect x="140" y="250" width="360" height="22" rx="6" fill="#2b2925"/>
+    <rect x="140" y="288" width="300" height="22" rx="6" fill="#2b2925"/>
+    <rect x="140" y="326" width="336" height="22" rx="6" fill="#b5563a"/>
+
+    <rect x="140" y="386" width="330" height="9" rx="4.5" fill="#cfc7ba"/>
+    <rect x="140" y="408" width="300" height="9" rx="4.5" fill="#cfc7ba"/>
+    <rect x="140" y="430" width="316" height="9" rx="4.5" fill="#cfc7ba"/>
+
+    <rect x="140" y="476" width="176" height="46" rx="4" fill="#2b2925"/>
+    <rect x="162" y="494" width="96" height="8" rx="4" fill="#f5f1ea"/>
+    <rect x="336" y="476" width="150" height="46" rx="4" fill="none" stroke="#2b2925" stroke-width="2"/>
+    <rect x="360" y="494" width="78" height="8" rx="4" fill="#6b665d"/>
+
+    <!-- изображение-заглушка -->
+    <rect x="740" y="180" width="320" height="360" rx="4" fill="#e3ddd2"/>
+    <rect x="740" y="180" width="320" height="360" rx="4" fill="none" stroke="#cfc7ba" stroke-width="2"/>
+    <circle cx="900" cy="320" r="64" fill="#cfc7ba"/>
+    <path d="M790 540c22-78 66-124 110-124s88 46 110 124z" fill="#cfc7ba"/>
+    <path d="M740 540l96-120 74 92 56-64 94 92v20H740z" fill="#b5563a" opacity=".85"/>
+
+    <!-- подвал страницы -->
+    <rect x="140" y="640" width="920" height="1" fill="#cfc7ba"/>
+    <rect x="140" y="662" width="120" height="8" rx="4" fill="#6b665d"/>
+    <rect x="960" y="662" width="100" height="8" rx="4" fill="#6b665d"/>
+</svg>
